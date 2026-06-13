@@ -1,0 +1,36 @@
+<html>
+<body>
+<script>
+  localStorage.setItem('gut-sh-decisions', JSON.stringify([
+    {
+      id: 'a3f7b2c',
+      decision: 'Ship the landing page redesign before A/B testing the copy variations',
+      prediction: 'The new hero section will increase signup conversion by at least 15%',
+      confidence: 4,
+      createdAt: '2026-06-13T11:42:00.000Z',
+      resolution: 'correct',
+      resolvedAt: '2026-06-13T12:30:00.000Z'
+    },
+    {
+      id: 'd9e1f4a',
+      decision: 'Switch the primary CTA color from blue to brand red',
+      prediction: 'Red will drive more clicks due to urgency signaling',
+      confidence: 3,
+      createdAt: '2026-06-13T10:15:00.000Z',
+      resolution: 'partial',
+      resolvedAt: '2026-06-13T11:00:00.000Z'
+    },
+    {
+      id: 'b2c8e6d',
+      decision: 'Cut the onboarding flow from 5 steps to 3 steps',
+      prediction: 'Completion rate will jump from 40% to over 60%',
+      confidence: 5,
+      createdAt: '2026-06-13T09:00:00.000Z',
+      resolution: null,
+      resolvedAt: null
+    }
+  ]));
+  window.location.href = 'http://localhost:5180/';
+</script>
+</body>
+</html>

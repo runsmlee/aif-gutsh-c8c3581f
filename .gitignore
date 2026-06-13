@@ -1,0 +1,7 @@
+node_modules
+dist
+.vercel
+*.png
+*.log
+.env
+.DS_Store
